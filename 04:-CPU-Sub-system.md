@@ -41,7 +41,7 @@ Orientation Sensor | I2C | Pin A4 - SDA, Pin A5 - SCL
 LCD | I2C | Pin A4 - SDA, Pin A5 - SCL
 Raspberry Pi | Serial | USB
 
-**2. Communications to Outside World**
+**2. External Communications**
 
 The rover must be able to communicate with and be controlled by a human.  The main interface will be via web pages.  Physical human interaction is required to load programs, debug programs and start, stop and reset the CPUs.
   
