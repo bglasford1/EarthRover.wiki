@@ -94,3 +94,31 @@ The Arduino is a low power CPU that is very flexible.  The minimum requirements 
 **4.2 Data Capture**
 
 It is best to have to Arduino drive the sensors and capture data because the Arduino has built in ADC capabilities.  The captured data should then be transferred to the Raspberry Pi for consideration and transmission.  
+
+**5. Sensor Communication**
+
+There are two built-in communications mechanisms to consider; SPI and I2C (Inter-Integrated Circuits).  SPI is faster but limited to two connected slaves.  I2C can have any number of slaves as long as they have a unique address.  I2C also has a two wire hook-up versus the SPI which is very connection intensive.  I2C is a short distance protocol which is the case for this project.  I2C will be employed in the internals of the rover.  
+
+The two I2C wires require pull-up resistors.  Use 2K resistors for the fast speed setting, about 400kbps and 10K resistors for the slow speed setting of 10kbps.  The slower speed should be used as it is probably more reliable and not much data is being passed.  All the devices must use the same voltage. 
+
+Each I2C slave requires a unique address.  The following table lists the I2C devices connected to the Arduino and their assigned addresses.
+
+Device | Address | Notes
+Lidar | 0x62 | Device will not respond to all call.
+Servo Driver | 0x40 | 6 additional address pins if chaining these together.
+Orientation Sensor | 0x28 | If ADR pin connected to 3v, address is 0x29.
+LCD | 0x70 | 3 additional address pins if using multiple LCDs.
+
+I2C is a synchronous protocol that has a clock signal line and a data line.  One device is the master and one is a slave.  There can be many slaves.  In this case the Arduino should be the master because it communicates with all the sensors as well as the Raspberry Pi.  The master generates the clock and initiates communications with the slaves.  The protocol is a multi-master bus, however the Wire library does not support this.  The protocol involves the sending of bytes.  The first byte is the slave address followed by a data byte.  Most of this is abstracted by the Wire library. 
+
+Wire.begin(address) initializes the Wire library.  The master does not provide an address.  Each transaction of data starts with Wire.beginTransmission(address) and ends with Wire.endTransmission().  Within this transaction you use Wire.write(data) Wire.read() and Wire.requestFrom(address, # of bytes).  Wire.read() is used to read a byte of data.  Wire.write() is used to write data.  A slave writes data when the master performs a requestFrom() call.  A master writes data to the slave between beginTransmission and endTransmission calls.  Data can be written as a string, a number or a series of bytes.  Wire.onRequest() is used by a slave to set up a function to be called when a master requests data via the Wire.requestFrom() call.  The Wire.onReceive() is used by the master to set up a function to be called when the slave sends data.  
+
+If I2C is used as the protocol between the Raspberry Pi and the Arduino  then the Pi can only be a master and this will not work.  For this interface, a simple serial connection will be used.  
+
+**6. Raspberry Pi to Arduino Communication**
+
+A simple serial communications mechanism will be used.  One option is to connect the Arduino UART, the Tx and Rx pins 0 and 1 with the Raspberry Pi UART, pins 8 and 10.  A level converter should be used for safety.  This turned out to be unreliable.  Instead a simple USB to USB connection will be used.  
+
+A good tutorial is https://roboticsbackend.com/raspberry-pi-arduino-serial-communication/. 
+Software wise the Arduino is read to go.  To configure the Raspberry Pi, first load the pyserial library using > pip install pyserial.  The Pi needs to know what the device name is.  It should be /dev/ttyACM0 set to a baud rate of 9600.  
+Arduino code is simple.  Setup using the command Serial.begin(9600).  Then send something using the command Serial.println(“Hello”).  
