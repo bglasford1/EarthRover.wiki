@@ -27,6 +27,7 @@ The basic sensor’s dimensions are 0.8” x 1.9” x 1.6” long.  The mounting
 **3. Pan and Tilt**
 
 The pan and tilt mechanism consists of two micro-servos.  These are connected to the Arduino using a PWM pin.  Pan and tilt mechanisms are used for the camera.  The distance detector uses only the pan servo.  A total of 3 PWM pins are required for both mechanisms.  
+
 Due to the fact that each servo (4 so far) requires two digital pins (4 pins) and the limitations of the Arduino digital pins (14 total, 6 PWM pins), it has been decided to use a PWM driver board.  This board uses I2C so there is no additional pin usage.  The board is addressed by soldering up to 6 solder address bits.  This board comes with a library for ease of coding.  An example of how to use the board is found here: https://learn.adafruit.com/16-channel-pwm-servo-driver.
 
 Given that the Lidar will create a narrow beam map of what is in front of the rover, a tilt servo is being dropped from the design.  The Lidar will only pan right and left.
