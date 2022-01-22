@@ -13,3 +13,23 @@ Given the stall amps, the proper size for the controller boards is the 2x15A boa
 The wires going to the motors need to be as short as possible.  Given this and the fact that to turn the motors on one side need to run, the motor controllers should be mounted in the bottom cavities of the central box where the two side motor wires enter the interior cavity. 
 
 The Roboclaws can handle motors with encoders.  With this added capability, the motors can measure distance traveled and control the speed of travel.  This is a required capability.  Two replacement motors were purchased to replace the rear motors.  An encoder motor is paired with a non-encoded motor to control speed and distance traveled.
+
+**2. Roboclaw Interface**
+
+The Roboclaw has multiple interface types.  The one that supports wheel encoding is Packet Serial Mode.  This uses a serial port interface.  The basic command consists of an address byte, a command byte, data bytes and a CRC16 byte.  A micro-controller can address up to 8 Roboclaws.  
+
+The Roboclaws require a 5V and ground connection as well as a UART TX and RX interface.  A basic example can be found at https://resources.basicmicro.com/standard-serial-bus-operation-with-arduino/  Examples from BasicMotion can be found at https://resources.basicmicro.com/category/arduino/. 
+
+The first step was to load the Motion Studio software onto a Windows laptop, connect a motor and 12v battery to the controller, then connect the controller to the PC with a USB cable.  After launching the software and selecting the device, the firmware required updating.  Once updated, they were both set to Packet Serial and one was set to address x128 which equates to address 0 or address 0x80 in Arduino speak and the other to address x129 or address 1 or address 0x81.  The motors were connected and controlled from the software as a first test.
+
+The main 12v battery and motor power wires connect to the screw connectors on one side of the controllers.  The encoder wires and connections to the Arduino connect to the other side via the push pins.  The simple motors only have +/- connections.  The encoder motors have 6 wires.  The red and black wires are the motor +/- wires.  The other four connect to the pin side of the controller.  The Yellow wire is Channel A, the brown wire is Channel B, the orange wire is sensor voltage + and the green wire is sensor voltage - wire. 
+ 
+The connections between the controllers and the Arduino are as follows.  Note that a pull-up resistor (1K to 4.7K) needs to be connected between the receive wiring harness and 5v power. 
+
+Function | Arduino | Roboclaw
+-----|----|----
+Transmit | Pin 11 | S1 signal pin on each (closest pin to edge)
+Ground | Any ground pin | S1 ground pin on each (inside pin)
+Receive	 |  10 | S2 signal pin on each (closest pin to edge)
+Power | 5v | DC pin	
+
