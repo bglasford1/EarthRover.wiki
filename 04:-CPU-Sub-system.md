@@ -121,5 +121,6 @@ If I2C is used as the protocol between the Raspberry Pi and the Arduino  then th
 A simple serial communications mechanism will be used.  One option is to connect the Arduino UART, the Tx and Rx pins 0 and 1 with the Raspberry Pi UART, pins 8 and 10.  A level converter should be used for safety.  This turned out to be unreliable.  Instead a simple USB to USB connection will be used.  
 
 A good tutorial is https://roboticsbackend.com/raspberry-pi-arduino-serial-communication/. 
+
 Software wise the Arduino is read to go.  To configure the Raspberry Pi, first load the pyserial library using > pip install pyserial.  The Pi needs to know what the device name is.  It should be /dev/ttyACM0 set to a baud rate of 9600.  
 Arduino code is simple.  Setup using the command Serial.begin(9600).  Then send something using the command Serial.println(“Hello”).  
