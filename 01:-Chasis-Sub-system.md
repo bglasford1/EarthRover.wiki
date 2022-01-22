@@ -9,6 +9,7 @@ Four motors are provided by the chassis kit.  They are DC motors and they need m
 The motors provided are 313 RPM heavy duty planetary gear motors that can propel the rover up to 5 MPH.  They require a minimum of 6 volts with a maximum of 12 volts.  The no load current is 0.52A and their stall current is 20A.  
 
 Given the stall amps, the proper size for the controller boards is the 2x15A boards which can handle a continuous draw of 15A and a surge of 30A.  The size of these boards is 2.92” x 2.05” x 0.67” high.  The Roboclaw setup software runs on Windows only.  The manuals can be found at www.basicmicro.com. 
+
 The wires going to the motors need to be as short as possible.  Given this and the fact that to turn the motors on one side need to run, the motor controllers should be mounted in the bottom cavities of the central box where the two side motor wires enter the interior cavity. 
 
 The Roboclaws can handle motors with encoders.  With this added capability, the motors can measure distance traveled and control the speed of travel.  This is a required capability.  Two replacement motors were purchased to replace the rear motors.  An encoder motor is paired with a non-encoded motor to control speed and distance traveled.
