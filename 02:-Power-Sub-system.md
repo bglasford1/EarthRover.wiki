@@ -12,8 +12,7 @@ Roboclaw logic | 2 | 5v | 30mA | 60mA |
 Roboclaw power | 2 | 6-35v |  |  | 
 Sonar | 2 | 5v | 15mA | 19mA | <2mA idle, only one active
 Lidar | 1 | 5v | 85mA | 85mA | 65mA idle
-PWM Driver | 1 | "3-5v logic |  |  | 
-5-6v power" | 10mA | 10mA | 5v max for logic, 5-6V power to drive servos (see servos)
+PWM Driver | 1 | 3-5v logic, 5-6v power | 10mA | 10mA | 5v max for logic, 5-6V power to drive servos (see servos)
 Servos | 4 | 5-6V | 120mA | 138mA | 6mA idle, only one active
 9-DOF Sensor | 1 | 5v | 60mA | 60mA | 
 Camera | 1 | 5v	200mA | 200mA | Can surge to 250mA
