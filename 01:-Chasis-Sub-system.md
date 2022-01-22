@@ -4,7 +4,8 @@ The number and size of components dictates the size of the rover central box and
 
 **1. Locomotion**
 
-Four motors are provided by the chassis kit.  They are DC motors and they need motor controllers.  The controllers of choice are Roboclaw motor controllers.  Each board controls two motors.  This requires two controller boards.  These boards are very sophisticated.  
+Four motors are provided by the chassis kit.  They are DC motors and they need motor controllers.  The controllers of choice are Roboclaw motor controllers.  Each board controls two motors.  This requires two controller boards.  These boards are very sophisticated. 
+ 
 The motors provided are 313 RPM heavy duty planetary gear motors that can propel the rover up to 5 MPH.  They require a minimum of 6 volts with a maximum of 12 volts.  The no load current is 0.52A and their stall current is 20A.  
 
 Given the stall amps, the proper size for the controller boards is the 2x15A boards which can handle a continuous draw of 15A and a surge of 30A.  The size of these boards is 2.92” x 2.05” x 0.67” high.  The Roboclaw setup software runs on Windows only.  The manuals can be found at www.basicmicro.com. 
