@@ -41,3 +41,24 @@ Orientation Sensor | I2C | Pin A4 - SDA, Pin A5 - SCL
 LCD | I2C | Pin A4 - SDA, Pin A5 - SCL
 Raspberry Pi | Serial | USB
 
+**2. Communications to Outside World**
+
+The rover must be able to communicate with and be controlled by a human.  The main interface will be via web pages.  Physical human interaction is required to load programs, debug programs and start, stop and reset the CPUs.
+  
+**3. Serial Port**
+
+Loading programs involves communicating between a desktop computer and the rover’s CPUs.  This is typically a USB interface.  For the Raspberry Pi this is achieved via SSH wirelessly.  For initial setup, a keyboard/mouse/display was used.  For the Arduino this is achieved via a USB connection.  To avoid taking the rover apart every time a software update is required, USB extension cables are required.  For the Raspberry Pi, a USB hub is used to connect the keyboard, mouse and USB thumb drive simultaneously.  
+
+**4. Debugging**
+
+Initial debugging for the Arduino is performed using the serial USB connector and Arduino IDE freeware software.  This type of debugging is useful in the early stages of development.  This interface is also used to load a new program.  
+
+Once the rover is ready to start exploring on its own, a different type of debugging is required.  This debugging is best accomplished via information written to an on-board LCD along with data written to the web pages.
+
+**5. LCD**
+
+The best LCD is a serial LCD.  The interface to these LCDs is via data lines that accept commands and data.  For both the Arduino and Raspberry Pi, there are HATs that are daughter boards that snap to the top of the CPU board.  Since the boards are contained within the robot core, an extension cable is required to locate the two LCD screens outside the core.
+
+An LCD board has too many data lines required to drive the display.  As a result there is a way to use the I2C protocol to drive the display with a backpack board.  This setup is described at https://learn.adafruit.com/i2c-spi-lcd-backpack/overview. This configuration can be used by both the Arduino and the Raspberry Pi.  There are libraries that make this easy to code.  
+
+The Arduino will have multiple I2C devices and the LCD will have to be jumped to provide an address other than zero.  The Raspberry Pi will use address zero.  The address is changed by physically jumpering the board.  To give the LCD an address of 1, solder the A0 jumper.  The code then needs the following line of code: LiquidCrystal lcd(1);
