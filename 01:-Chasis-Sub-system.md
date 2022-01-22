@@ -45,3 +45,39 @@ Encoder Power | Orange wire | +/- connector (closest pin to edge)
 Encoder Ground | Green wire | +/- connector (inside pin)
 Logic Power |  | LB IN power pin (closest pin to edge)
 Logic Ground |  | LB IN ground pin (inside pin)
+
+There are many commands.  The commands of interest are:
+
+0 - Drive Forward Motor 1
+
+1 - Drive Backwards Motor 1
+
+2 - Set Main Voltage Minimum
+
+3 - Set Main Voltage Maximum
+
+4 - Drive Forward Motor 2
+
+5 - Drive Backward Motor 2
+
+24 - Read Main Battery Voltage
+
+25 - Read Logic Battery Voltage
+
+90 - Read Status
+
+**3. Wheel Encoding**
+
+To facilitate position and speed motor control, wheel encoding is required.  The Roboclaw controllers have encoding capabilities built in.  However the motors require encoder hardware.  There are alternate motors that include encoder hardware.  These are found at Servo City, part #638328.  Given the cost only the rear two motors will be swapped out.  
+
+There is a calibration procedure that must be run to calibrate each motor.  
+
+There are many commands.  The commands of interest are:
+
+16 - Read Encoder Count/Value for M1
+
+17 - Read Encoder Count/Value for M2
+
+37 - Drive M1 / M2 With Signed Speed
+
+43 - Buffered Drive M1 / M2 With Signaled Speed and Distance
