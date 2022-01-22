@@ -31,5 +31,17 @@ Function | Arduino | Roboclaw
 Transmit | Pin 11 | S1 signal pin on each (closest pin to edge)
 Ground | Any ground pin | S1 ground pin on each (inside pin)
 Receive	 |  10 | S2 signal pin on each (closest pin to edge)
-Power | 5v | DC pin	
+Power | 5v DC pin |	
 
+The encoder pins need to be connected from the motors to the Roboclaw.  The following table lists those connections.  Eventually the logic battery needs to be connected to the controllers as well.  
+
+Function | Motor | Roboclaw
+----|----|----
+Motor 1 Channel A | Yellow wire | EN1 signal A pin (closest pin to edge)
+Motor 1 Channel B | Brown wire | EN1 signal B pin (inside pin)
+Motor 2 Channel A | Yellow wire | EN2 signal A pin (closest pin to edge)
+Motor 2 Channel B | Brown wire | EN2 signal B pin (inside pin)
+Encoder Power | Orange wire | +/- connector (closest pin to edge)
+Encoder Ground | Green wire | +/- connector (inside pin)
+Logic Power |  | LB IN power pin (closest pin to edge)
+Logic Ground |  | LB IN ground pin (inside pin)
