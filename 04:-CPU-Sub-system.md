@@ -83,3 +83,14 @@ The camera to use is the one that is compatible with the Raspberry Pi and plugs 
 
 Web communications is accomplished via the WiFi interface and a web page.  The details of this design is defined in the Software section.  
 
+**4. Arduino**
+
+The Arduino can be thought of as the small brain providing lower level connections to the sensors without much thought or planning involved. The Arduino is an open source real time micro controller complete with A-to-D and D-to-A converters, built in RAM, serial port, external interrupts, PWM, plus timers.  The Uno has 14 digital I/O pins, 6 analog inputs, one USB connection, and an ICSP header.  Version 3 of the Uno has 2KB of SRAM and 1KB of EEPROM.  
+
+**4.1 Battery**
+
+The Arduino is a low power CPU that is very flexible.  The minimum requirements is 5V and a nominal current of 50mA.  A full power draw depends on how many sensors are being powered.
+
+**4.2 Data Capture**
+
+It is best to have to Arduino drive the sensors and capture data because the Arduino has built in ADC capabilities.  The captured data should then be transferred to the Raspberry Pi for consideration and transmission.  
