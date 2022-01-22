@@ -104,6 +104,7 @@ The two I2C wires require pull-up resistors.  Use 2K resistors for the fast spee
 Each I2C slave requires a unique address.  The following table lists the I2C devices connected to the Arduino and their assigned addresses.
 
 Device | Address | Notes
+----|----|----
 Lidar | 0x62 | Device will not respond to all call.
 Servo Driver | 0x40 | 6 additional address pins if chaining these together.
 Orientation Sensor | 0x28 | If ADR pin connected to 3v, address is 0x29.
