@@ -18,5 +18,5 @@ Servos | 4 | 5-6V | 120mA | 138mA | 6mA idle, only one active
 Camera | 1 | 5v | 200mA | 200mA | Can surge to 250mA
 LCD | 2 | 5v | 1mA | 2mA | 
 LCD Backpack | 2 | 5v |  |  | 
-Motors - No load | 4 | 6-12v | 0.5A | "2A | 	
+Motors - No load | 4 | 6-12v | 0.5A | 2A | 	
 Motors - Stall | 4 | 6-12v | 20A | 80A	 | 
