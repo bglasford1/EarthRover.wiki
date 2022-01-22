@@ -20,7 +20,8 @@ The range of the v3HP is 131 feet max with a resolution of 1 cm.  The accuracy i
 
 The units communicate via I2C as well as PWM.  The I2C address by default is 0x62.  There is a 6-wire plug that contains 5v, ground, SDA, SCL, power enable and mode.  The power enable and mode pins are used for PWM, which would not be used in this case.  There should be a 1000uF electrolytic capacitor across the power and ground pins.  The I2C supports 400kHz Fast Mode and operates internally at 3.3v, however it contains an internal level shifter and can run at 5v.   
 
-There is an Arduino library called LIDARLite that makes interfacing easy.  A tutorial can be found at https://learn.sparkfun.com/tutorials/lidar-lite-v3-hookup-guide?_ga=2.191783016.374479072.1587138247-2089817138.1586905452. 
+There is an Arduino library called LIDARLite that makes interfacing easy.  A tutorial can be found at https://learn.sparkfun.com/tutorials/lidar-lite-v3-hookup-guide?_ga=2.191783016.374479072.1587138247-2089817138.1586905452.
+ 
 The basic sensor’s dimensions are 0.8” x 1.9” x 1.6” long.  The mounting holes are 1.08” x 1.15”.  
 
 **3. Pan and Tilt**
