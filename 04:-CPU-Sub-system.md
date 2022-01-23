@@ -69,9 +69,7 @@ The Arduino will have multiple I2C devices and the LCD will have to be jumped to
 
 The Raspberry Pi can be thought of as the big brain.  It solves the following problems out of the box: serial interface, bluetooth, USB interface, WiFi, disk space, timers, memory plus many more.  It provides a very small footprint.  
 
-The on-board RAM for a Raspberry Pi 4 is either 1, 2 or 4 GB.  The on-board disk space is dependent on the size of the Micro SD card installed.  A dedicated attached camera can be installed.  
-
-Initially the old Raspberry Pi 3 that was used as a weather station will be repurposed for use on the rover.  
+The initial testing was performed with an old Raspberry Pi 3.  Due to pandemic limitations and a bit of common sense, the configuration has been modified to use a Raspberry Pi Zero.  The Zero is less than half the size, but has the required interfaces; the camera I/F, the 40-pin GPIO I/F, a USB port and WIFI.  The on-board disk space is dependent on the size of the Micro SD card installed.  
 
 **3.1 Battery**
 
