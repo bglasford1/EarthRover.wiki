@@ -2,3 +2,6 @@ The design is subdivided into sub-systems.  Each sub-system has a cohesive relat
 
 The diagram below shows the subsystems and their major physical components.  Connecting each physical component is an interface line that has to be physically connected and possibly addressed from a software perspective.  
 
+![Front View](FrontView.jpg)
+
+![Side View](SideView.jpg)
