@@ -6,6 +6,12 @@ The central box measures 8” x 3.68” x 2.64” high. Underneath the central b
 
 The diagram below shows the approximate location of items.  The metal parts are black.  The components are blue.
 
+![Inside HW](InsideHW.png)
+
+![Inside View](InsideView.jpeg)
+
+![Inside View2](InsideView2.jpeg)
+
 **2. Outside**
 
 The items that mount on the outside of the rover are the items that absolutely require outside mounting.  These include drop-off detectors, sonar mast, camera mast, solar panels and LCD panels.
@@ -13,3 +19,5 @@ The items that mount on the outside of the rover are the items that absolutely r
 There are three u-shaped rails mounted to the top, front and back of the central box.  These rails are 1.5” x 1.5” and run the width of the central box.  The drop-off detectors will mount on the front and rear rails looking downward.  The sonar and camera pan and tilt mechanisms will mount on the top rail, one on each side.  The solar panel will mount on the back half of the top of the central box.  The two LCD panels will mount on the front half of the top of the central box.  
 
 The diagram below shows the approximate location of items.  The metal parts are black.  The components are blue.
+
+![Outside HW](OutsideHW.png)
