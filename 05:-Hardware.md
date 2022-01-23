@@ -21,3 +21,5 @@ There are three u-shaped rails mounted to the top, front and back of the central
 The diagram below shows the approximate location of items.  The metal parts are black.  The components are blue.
 
 ![Outside HW](OutsideHW.png)
+
+![Outside View](FrontView2.jpeg)
