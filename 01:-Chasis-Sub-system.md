@@ -14,6 +14,8 @@ The wires going to the motors need to be as short as possible.  Given this and t
 
 The Roboclaws can handle motors with encoders.  With this added capability, the motors can measure distance traveled and control the speed of travel.  This is a required capability.  Two replacement motors were purchased to replace the rear motors.  An encoder motor is paired with a non-encoded motor to control speed and distance traveled.
 
+![Roboclaw](Roboclaw.jpeg)
+
 **2. Roboclaw Interface**
 
 The Roboclaw has multiple interface types.  The one that supports wheel encoding is Packet Serial Mode.  This uses a serial port interface.  The basic command consists of an address byte, a command byte, data bytes and a CRC16 byte.  A micro-controller can address up to 8 Roboclaws.  
