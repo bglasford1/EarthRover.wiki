@@ -1,5 +1,7 @@
 The rover shall be able to sense its surroundings.  The surroundings include fixed physical objects and drop-offs.  The surroundings also include the amount of available light to aid recharging, orientation and video feed to aid in navigation.
   
+![Sensor Mast](SensorMast.jpeg)
+
 **1. Sonar**
 
 The more complex object detection is detection from a distance.  The detection need only occur in the forward direction.  The distance to the detected object need not be measured for the specific required functionality of this rover.  
