@@ -1,5 +1,11 @@
 The rover has a central box cavity to contain the sensitive equipment such as electronic boards.  Everything that is not absolutely required to be outside will be located inside the central box.
-  
+
+**1. Wiring**
+
+The wiring diagram is shown below.  It is simple in that most sensors can use the I2C protocol.  The Roboclaw controllers use a serial interface.  The two CPUs connect via a USB wire.  The camera has a dedicated port on the Raspberry Pi.  
+
+![Wiring Diagram](WiringDiagram.jpeg)
+ 
 **1. Inside**
 
 The central box measures 8” x 3.68” x 2.64” high. Underneath the central box is a main beam that the wheel bars are attached to.  This is unusable space.  On either side of the main beam are void spaces that are protected by plating.  These spaces will hold the motor controllers.  The wires from the motors to the motor controllers should be as short as possible.  The two battery packs should be mounted as low as possible.  They are too large to mount in the lower void spaces, therefore they should be mounted on the floor of the central box.  The two remaining large components are the two CPU boards.  They will be mounted on the ceiling of the central box.  Other various boards such as the 9 degree of freedom compass/tilt board will mount within the central box.  
