@@ -141,6 +141,8 @@ The /test page allows for individual low level Arduino commands to be sent direc
  
 The /lidar page displays a graphical representation of the Lidar results in a 180 degree sweep.
 
+![Lidar Chart](LidarChart.jpeg)
+
 The /sunlight page displays a graphical representation of the sunlight strength for a given hour of the day on a two dimensional map of the travel path.
 
 The /restart page restarts the Arduino from the main menu.
