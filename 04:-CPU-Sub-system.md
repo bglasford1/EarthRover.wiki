@@ -118,7 +118,7 @@ If I2C is used as the protocol between the Raspberry Pi and the Arduino  then th
 
 **6. Raspberry Pi to Arduino Communication**
 
-A simple serial communications mechanism will be used.  One option is to connect the Arduino UART, the Tx and Rx pins 0 and 1 with the Raspberry Pi UART, pins 8 and 10.  A level converter should be used for safety.  This turned out to be unreliable.  Instead a simple USB to USB connection will be used.  
+A simple serial communications mechanism is used to communicate between the two computers.  One option is to connect the Arduino UART, the Tx and Rx pins 0 and 1 with the Raspberry Pi UART, pins 8 and 10.  A level converter should be used for safety.  This turned out to be unreliable.  Instead a simple USB to USB connection is used.  
 
 A good tutorial is https://roboticsbackend.com/raspberry-pi-arduino-serial-communication/. 
 
