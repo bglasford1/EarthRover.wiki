@@ -23,3 +23,5 @@ The diagram below shows the approximate location of items.  The metal parts are 
 ![Outside HW](OutsideHW.png)
 
 ![Outside View](FrontView2.jpeg)
+
+![Side View](SideView.jpeg)
