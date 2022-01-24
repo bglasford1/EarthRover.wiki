@@ -127,7 +127,7 @@ The web interface will serve out camera images, pages of data giving situational
 
 The web interface definition along with the Raspberry Pi setup and configuration is defined in a separate document named Pi Setup.odt.
 
-The /index page displays subsystem status so you know the functional status of the rover.
+The /index or home page displays subsystem status so you know the functional status of the rover.
 
 The /status page displays various data values such as direction, tilt, forward distance scan, power values, drop-off distances, camera orientation and sunlight strength.  
 
