@@ -1,4 +1,4 @@
-The rover shall be able to sense its surroundings.  The surroundings include fixed physical objects and drop-offs.  The surroundings also include the amount of available light to aid recharging, orientation and video feed to aid in navigation.
+The rover shall be able to sense its surroundings.  The surroundings include fixed physical objects and drop-offs.  The surroundings also include the amount of available light to aid recharging, orientation and video feed to aid in navigation.  BTW, to neatly organize wire bundles, wrap them in dental floss.
   
 ![Sensor Mast](SensorMast.jpeg)
 
