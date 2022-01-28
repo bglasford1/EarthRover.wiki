@@ -30,6 +30,7 @@ Device | Connection | Pin Assignment
 Camera | Dedicated Port | Dedicated Port
 Arduino | Serial | USB
 LCD | I2C - addr 1 | Pin 27 -  SDA0, Pin 28 - SCL0
+Power | GPIO Pins | Pin 2 - 5V, Pin 6 - Ground
 
 Arduino:
 
