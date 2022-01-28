@@ -53,7 +53,8 @@ The other side of the DPDT switch will put the rover in charge mode where an ext
 
 **4. Voltage Regulation**
 
-The selected step up/down voltage regulator from servocity.com can accept voltage inputs from 3V to 30V.  It provides a fixed 5V output +/- 4%.  There is protection against reverse voltage, over-current protection and over-temperature protection.  The current draw should be less than 2 A.  The Raspberry Pi 3 has a recommended capacity of 2.5A with a bare bones consumption of 500mA.  There will be no USB items attached.  
+The selected step up/down voltage regulator from servocity.com can accept voltage inputs from 3V to 30V.  It provides a fixed 5V output +/- 4%.  There is protection against reverse voltage, over-current protection and over-temperature protection.  The current draw should be less than 2 A.  The Raspberry Pi Zero W uses 260mA at idle and 580 mA when stressed.  There will be no USB items attached.   This power is supplied using the 5V and GND pins of the GPIO (pins 2/4 and 6).
+
  
 **5. Recharging**
 
