@@ -74,7 +74,7 @@ The initial testing was performed with an old Raspberry Pi 3.  Due to pandemic l
 
 **3.1 Battery**
 
-The Raspberry Pi requires a 5V DC power supply, 3A via a USB port or the GPIO pins or via wall wart.  The typical bare-board power draw is 600 mA with a max of 1.2 A.  For the rover, the battery pack should be attached to pins 2 (+5V) and 6.  For the modern Pi you would need at least 6 AA batteries.  The better solution is to get a lithium ion battery Pi HAT to power the Pi and another rechargeable battery for the rest of the robot.  The Pi HAT power supply will act as an uninterruptible power supply to perform an orderly shutdown if the main battery fails.  Possible battery solutions include: MakerFocus Battery pack and UPS, PiJuice HAT, Kuman Lithium Battery Pack, etal.  Initially a backup battery for the Raspberry Pi will not be utilized.
+The Raspberry Pi requires a 5V DC power supply, 3A via a USB port or the GPIO pins or via wall wart.  The maximum power draw is 580 mA with a max of 1.2 A.  For the rover, the battery pack should be attached to pins 2 (+5V) and 6 (GND).  For the modern Pi you would need at least 6 AA batteries.  The better solution is to get a lithium ion battery Pi HAT to power the Pi and another rechargeable battery for the rest of the robot.  The Pi HAT power supply will act as an uninterruptible power supply to perform an orderly shutdown if the main battery fails.  Possible battery solutions include: MakerFocus Battery pack and UPS, PiJuice HAT, Kuman Lithium Battery Pack, etal.  Initially a backup battery for the Raspberry Pi will not be utilized.
 
 **3.2 Camera**
 
