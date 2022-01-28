@@ -6,7 +6,7 @@ There are many varying power requirements in terms of voltage and amperage.  The
 
 Device | # | Volts | Amps | Total Amps | Notes
 ----|----|----|----|----|-----
-Raspberry Pi 3 | 1 | 5v | 600mA | 600mA | Up to 1A
+Raspberry Pi Zero | 1 | 5v | 580mA | 600mA | Up to 1A
 Arduino Uno | 1 | 5v | 50mA | 50mA | Must be regulated 5v
 Roboclaw logic | 2 | 5v | 30mA | 60mA | 
 Roboclaw power | 2 | 6-35v |  |  | 
