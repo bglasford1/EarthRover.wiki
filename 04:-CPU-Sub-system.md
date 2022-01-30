@@ -15,7 +15,7 @@ The functions for the Arduino CPU include:
 * Pan & Tilt Control
 * Light Detection
 
-![Brains](TheBrains.jpeg)
+![CPUs](CPUs.jpeg)
 
 An example project can be found at https://www.instructables.com/id/Mobile-Station-Prototype-for-Environmental-Data-Ca/ 
 
