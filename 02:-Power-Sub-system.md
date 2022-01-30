@@ -62,7 +62,7 @@ The rover must be able to recharge itself.  This can either be accomplished via 
 
 This rover design will utilize a solar cell recharging method.  The solar cells capacity depends on the capacity of the batteries.  The voltage supplied by the solar cells must be more than the voltage supplied by the batteries.  
 
-During initial assembly and check-out the capability exists to charge the rover from a wall wart charger.  
+During initial assembly and check-out the capability exists to charge the rover from a wall wart charger.  There is a switch on the side that toggles the rover between charge and run.  If the switch is in the position towards the LED then it is in the run mode.  To charge there are three screw posts on the other side of the on switch.  The middle one is ground.  The top one is used to charge the small battery pack and the lower one charges the larger battery pack. 
 
 **6. Sensing Battery Voltage**
 
