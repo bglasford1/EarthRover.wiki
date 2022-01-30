@@ -64,6 +64,8 @@ This rover design will utilize a solar cell recharging method.  The solar cells 
 
 During initial assembly and check-out the capability exists to charge the rover from a wall wart charger.  There is a switch on the side that toggles the rover between charge and run.  If the switch is in the position towards the LED then it is in the run mode.  To charge there are three screw posts on the other side of the on switch.  The middle one is ground.  The top one is used to charge the small battery pack and the lower one charges the larger battery pack. 
 
+![Side View](SideControl.jpeg)
+
 **6. Sensing Battery Voltage**
 
 Battery voltage of the power battery can be read from the Roboclaw controllers.  Given that the logic feed is regulated, the voltage of the logic battery will be read via an A to D converter on the Arduino.  
