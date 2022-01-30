@@ -43,6 +43,7 @@ Lidar | I2C | Pin A4 - SDA, Pin A5 - SCL
 Orientation Sensor | I2C | Pin A4 - SDA, Pin A5 - SCL
 LCD | I2C | Pin A4 - SDA, Pin A5 - SCL
 Raspberry Pi | Serial | USB
+Power | Pins | VIN, GND
 
 **2. External Communications**
 
