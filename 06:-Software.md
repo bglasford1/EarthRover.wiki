@@ -129,6 +129,8 @@ The web interface definition along with the Raspberry Pi setup and configuration
 
 The /index or home page displays subsystem status so you know the functional status of the rover.
 
+![Index](Home.png)
+
 The /status or situational awareness page displays various data values such as direction, tilt, forward distance scan, power values, drop-off distances, camera orientation and sunlight strength.  
 
 The /command page consists of the list of possible commands and as each command is selected, the optional data is input, then the command is added to the command string.  
