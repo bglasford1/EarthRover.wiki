@@ -133,23 +133,37 @@ The /index or home page displays subsystem status so you know the functional sta
 
 The /status or situational awareness page displays various data values such as direction, tilt, forward distance scan, power values, drop-off distances, camera orientation and sunlight strength.  
 
+![Status](Status.png)
+
 The /command page consists of the list of possible commands and as each command is selected, the optional data is input, then the command is added to the command string.  
 
-The /camera page displays still images.  
+![Command](Command.png)
 
 The /images page allows management of images and sets an image to display.  This is a checkbox list of all images.  
 
+![Images](Images.png)
+
+The /view page displays still images.  
+
+![View](View.png)
+
 The /test page allows for individual low level Arduino commands to be sent directly to the Arduino.  This is for testing purposes. 
  
+![Test](Test.png)
+
 The /lidar page displays a graphical representation of the Lidar results in a 180 degree sweep.
 
 ![Lidar Chart](LidarChart.jpeg)
 
 The /sunlight page displays a graphical representation of the sunlight strength for a given hour of the day on a two dimensional map of the travel path.
 
-The /restart page restarts the Arduino from the main menu.
+The /restart page restarts the Arduino from the main menu.  Note that there is no sub-menu, it simply restarts.
 
 The /shutdown page shuts down the Raspberry Pi from the main menu.
 
+![Shutdown](Shutdown.png)
+
 The /help page provides help for commands and other explanations of capabilities.  
+
+![Help](Help.png)
 
