@@ -139,6 +139,10 @@ The /command page consists of the list of possible commands and as each command 
 
 ![Command](Command.png)
 
+The /test page allows for individual low level Arduino commands to be sent directly to the Arduino.  This is for testing purposes. 
+ 
+![Test](Test.png)
+
 The /images page allows management of images and sets an image to display.  This is a checkbox list of all images.  
 
 ![Images](Images.png)
@@ -146,10 +150,6 @@ The /images page allows management of images and sets an image to display.  This
 The /view page displays still images.  
 
 ![View](View.png)
-
-The /test page allows for individual low level Arduino commands to be sent directly to the Arduino.  This is for testing purposes. 
- 
-![Test](Test.png)
 
 The /lidar page displays a graphical representation of the Lidar results in a 180 degree sweep.
 
